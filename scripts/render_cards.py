@@ -72,8 +72,8 @@ STACK_SANS = "Inter,'Segoe UI',system-ui,-apple-system,sans-serif"
 STACK_MONO = "'Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 
 TILES = [
-    dict(slug="portfolio", label="PORTFOLIO", title="See my work", sub="jatinportfolio-rosy.vercel.app",
-         url="https://jatinportfolio-rosy.vercel.app", accent="#96ceb4", icon="window"),
+    dict(slug="portfolio", label="PORTFOLIO", title="See my work", sub="jatin-01.vercel.app",
+         url="https://jatin-01.vercel.app", accent="#96ceb4", icon="window"),
     dict(slug="linkedin", label="LINKEDIN", title="Let’s connect", sub="in/jatin-sharma-391830283",
          url="https://www.linkedin.com/in/jatin-sharma-391830283/", accent="#4ecdc4", icon="in"),
     dict(slug="leetcode", label="LEETCODE", title="Challenge me", sub="Jatin_10_54",
