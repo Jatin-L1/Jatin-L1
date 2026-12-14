@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jatin01-sharma.vercel.app"><img src="cards/tile-portfolio.svg" width="32.5%" alt="Portfolio: jatin01-sharma.vercel.app"></a>
+  <a href="https://jatinportfolio-rosy.vercel.app"><img src="cards/tile-portfolio.svg" width="32.5%" alt="Portfolio: jatinportfolio-rosy.vercel.app"></a>
   <a href="https://www.linkedin.com/in/jatin-sharma-391830283/"><img src="cards/tile-linkedin.svg" width="32.5%" alt="LinkedIn: Jatin Sharma"></a>
   <a href="https://leetcode.com/Jatin_10_54"><img src="cards/tile-leetcode.svg" width="32.5%" alt="LeetCode: Jatin_10_54"></a>
 </p>
